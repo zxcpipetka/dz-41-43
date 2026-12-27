@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug dz1",
+      "program": "${workspaceFolder}/dz1/dist/index.js",
+      "cwd": "${workspaceFolder}/dz1",
+      "sourceMaps": true,
+      "outFiles": ["${workspaceFolder}/dz1/dist/**/*.js"]
+    }
+  ]
+}
